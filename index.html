@@ -137,34 +137,38 @@
 
         </div>
 
-        <!-- ⏱️ Pre-Order Estimated Delivery Box -->
+        <!-- ⏱️ Pre-Order Details Box (รวมระยะเวลาการเปิดจอง) -->
         <div class="bg-[#EFECE6] border border-[#E2DCCE] rounded-2xl p-4 space-y-3">
             <div class="flex items-center justify-between border-b border-[#E2DCCE] pb-2">
                 <span class="text-xs font-semibold text-[#3E2723]">
-                    <i class="fa-solid fa-truck-fast mr-1.5 text-amber-800"></i>กำหนดการจัดส่ง Pre-Order
+                    <i class="fa-solid fa-calendar-check mr-1.5 text-amber-800"></i>กำหนดการ Pre-Order
                 </span>
-                <span class="text-[10px] bg-[#3E2723] text-stone-100 px-2.5 py-0.5 rounded-full">รอบที่ 1</span>
+                <span class="text-[10px] bg-[#3E2723] text-stone-100 px-2.5 py-0.5 rounded-full font-medium">รอบที่ 1</span>
             </div>
 
-            <div class="text-xs space-y-1.5 text-stone-700">
-                <div class="flex justify-between">
-                    <span class="text-stone-500">สั่งซื้อวันนี้ (เปิดรับจอง):</span>
-                    <span class="font-medium text-[#3E2723]">วันนี้</span>
+            <div class="text-xs space-y-2 text-stone-700">
+                <div class="flex justify-between items-center">
+                    <span class="text-stone-500">ระยะเวลาเปิดรับจอง:</span>
+                    <span class="font-bold text-[#3E2723] bg-amber-100/60 px-2 py-0.5 rounded">1 ส.ค. - 10 ส.ค. 2569</span>
                 </div>
-                <div class="flex justify-between">
-                    <span class="text-stone-500">คาดว่าได้รับสินค้าประมาณ:</span>
-                    <span class="font-bold text-amber-900">10 - 15 วันหลังปิดจอง</span>
+                <div class="flex justify-between items-center">
+                    <span class="text-stone-500">คาดว่าเริ่มจัดส่ง:</span>
+                    <span class="font-bold text-amber-900">20 - 25 ส.ค. 2569</span>
                 </div>
             </div>
         </div>
 
-        <!-- Checkout Form -->
+        <!-- Checkout Form (รวมช่องชื่อ, เบอร์โทรศัพท์ และที่อยู่จัดส่งจบในหน้าเดียว) -->
         <form class="space-y-3" onsubmit="event.preventDefault(); alert('ระบบจำลองการส่งข้อมูลเรียบร้อยแล้ว!');">
             <input type="text" placeholder="ชื่อ-นามสกุล ผู้สั่งจอง" required 
                    class="w-full bg-white border border-[#E2DCCE] rounded-xl px-4 py-3 text-xs text-[#2C221E] focus:outline-none focus:border-[#795548] shadow-sm">
+            
             <input type="tel" placeholder="เบอร์โทรศัพท์" required 
                    class="w-full bg-white border border-[#E2DCCE] rounded-xl px-4 py-3 text-xs text-[#2C221E] focus:outline-none focus:border-[#795548] shadow-sm">
             
+            <textarea placeholder="ที่อยู่จัดส่ง (บ้านเลขที่, ถนน, แขวง/ตำบล, เขต/อำเภอ, จังหวัด, รหัสไปรษณีย์)" rows="3" required
+                      class="w-full bg-white border border-[#E2DCCE] rounded-xl px-4 py-3 text-xs text-[#2C221E] focus:outline-none focus:border-[#795548] shadow-sm resize-none"></textarea>
+
             <button type="submit" class="w-full py-4 bg-[#3E2723] hover:bg-[#271815] text-white font-medium text-xs tracking-wider uppercase rounded-xl transition shadow-lg">
                 ยืนยันการสั่งจอง Pre-Order
             </button>
